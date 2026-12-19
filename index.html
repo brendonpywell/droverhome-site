@@ -13,7 +13,9 @@
       background: #f7f7f5; color: #1f2933; text-align: center;
     }
     h1 { font-size: clamp(2rem, 6vw, 3.25rem); margin: 0 0 .5rem; letter-spacing: -.02em; }
-    p { font-size: clamp(1.1rem, 3vw, 1.4rem); margin: 0; color: #52606d; }
+    p { font-size: clamp(1.1rem, 3vw, 1.4rem); margin: 0; color: #52606d; animation: pulse 4s ease-in-out infinite; }
+    @keyframes pulse { 50% { transform: scale(1.1); } }
+    @media (prefers-reduced-motion: reduce) { p { animation: none; } }
   </style>
 </head>
 <body>
